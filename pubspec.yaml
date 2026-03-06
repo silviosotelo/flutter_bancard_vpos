@@ -1,0 +1,40 @@
+name: bancard_vpos
+description: >-
+  Flutter package for Bancard VPOS 2.0 payments (Paraguay).
+  Supports single buy and recurring payments with native card management.
+  No backend required.
+version: 0.1.0
+homepage: https://github.com/silviosotelo/bancard_vpos
+repository: https://github.com/silviosotelo/bancard_vpos
+issue_tracker: https://github.com/silviosotelo/bancard_vpos/issues
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+  flutter: ">=3.16.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  crypto: ^3.0.3
+  flutter_inappwebview: ^6.1.5
+  lottie: ^3.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  mockito: ^5.4.4
+  build_runner: ^2.4.9
+
+flutter:
+  assets:
+    - assets/payment_success.json
+    - assets/payment_failed.json
+
+topics:
+  - payments
+  - bancard
+  - vpos
+  - paraguay
+  - ecommerce
